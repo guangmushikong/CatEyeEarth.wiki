@@ -1,11 +1,18 @@
 
 /Volumes/mac/cateye/###3rdParty
+
                     ###Data 
-                       ####simple.earth         
+
+                       ####simple.earth
+         
                        ####XIAN
+
                             ###古交.*
+
                             ###路网.*
+
                     ###OpenSceneGraph
+
                     ###osgearth
 
 ---------------------------------
