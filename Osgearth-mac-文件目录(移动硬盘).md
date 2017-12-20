@@ -1,19 +1,14 @@
 
-/Volumes/mac/cateye/###3rdParty
+/Volumes/mac/cateye/
 
-                    ###Data 
-
-                       ####simple.earth
-         
-                       ####XIAN
-
-                            ###古交.*
-
-                            ###路网.*
-
-                    ###OpenSceneGraph
-
-                    ###osgearth
+                    ---3rdParty
+                    ---Data 
+                       ---simple.earth
+                       ---XIAN
+                           ---古交.*
+                           ---路网.*
+                    ---OpenSceneGraph
+                    ---osgearth
 
 ---------------------------------
  例子程序配置
